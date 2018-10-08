@@ -74,6 +74,21 @@
 - `channel_id` is not required - some messages are sent directly to other `users`
 - `edit_flag` is important - Discord reveals that a message has been edited
 
+## ```Invites```
+
+**column name**  | **data type** | **details**
+-----------------|---------------|-----------------------
+`id`             | integer       | not null, primary key
+`server_id`      | integer       | not null, indexed
+`url`            | string        | not null, indexed
+`number of uses` | integer       | not null
+`created_at`     | datetime      | not null
+`updated_at`     | datetime      | not null
+
+- `server_id` references `servers`
+- index on `server_id`
+- Timestamps especially important here so that invites can expire properly
+
 ## Schema for Bonus features
 ### Bonus features include: Friends, Blocks, Roles and Permissions, Emoji and Reacts, and Categories
 
