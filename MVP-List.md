@@ -13,6 +13,8 @@
 - Users can delete servers
 - Users can create invites for servers
 - Users can edit server settings
+- Users can search for servers
+- Users can join servers
 
 ## 4. Channels within Servers (2 days)
 - Users can create new channels
@@ -21,6 +23,7 @@
 - Users can edit channels
 - Users can give channels topics
 - Users can see a list of users in the channel
+- Users can search for channels
 
 ## 5. Live Chat (2 days)
 - Users can send messages to channels
@@ -75,4 +78,3 @@ Bonus Features
 - Server, channel, and category mutes
 - Rate limiting
 - Bot protection
-- Search functions
