@@ -20,12 +20,13 @@
 -----------------|---------------|-----------------------
 `id`             | integer       | not null, primary key
 `owner_id`       | integer       | not null, indexed
-`name`           | string        | not null
+`name`           | string        | not null, indexed, unique
 `created_at`     | datetime      | not null
 `updated_at`     | datetime      | not null
 
 - `owner_id` references `users`
 - index on `owner_id`
+- index on `name, unique: true`
 
 ## ```Channels```
 
@@ -33,12 +34,13 @@
 -----------------|---------------|-----------------------
 `id`             | integer       | not null, primary key
 `server_id`      | integer       | not null, indexed
-`name`           | string        | not null
+`name`           | string        | not null, indexed
 `created_at`     | datetime      | not null
 `updated_at`     | datetime      | not null
 
 - `server_id` references `servers`
 - index on `server_id`
+- indexed on [`name`, `server_id`], unique: true (within scope of server)
 
 ## ```Memberships```
 
