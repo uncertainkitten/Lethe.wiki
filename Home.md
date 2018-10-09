@@ -1,6 +1,6 @@
 # Welcome to Lethe - what will (eventually) be a clone of Discord
 
-- [dummy link](Live-not-yet-active)
+- [Live (not yet active)](dummy-link)
 - [MVP List](MVP-List)
 - [Schema](schema)
 - [Sample State](Sample-State)
