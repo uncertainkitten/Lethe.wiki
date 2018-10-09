@@ -1,6 +1,15 @@
 ```javascript
 {
   entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "Eris"
+      },
+      3: {
+        id: 3,
+        username: "UserThree",
+      }
     servers: {
       1: {
         id: 1,
@@ -98,16 +107,13 @@
        body: "UserThree was banned for attempted SQL injection",
        edit_flag: false
        }
-    users: {
-      1: {
-        id: 1,
-        username: "Eris"
-      },
-      3: {
-        id: 3,
-        username: "UserThree",
-      }
     }
+  }
+  session: {
+    id: 3
+  }
+  errors: {
+    session: []
   }
 }
 ```
