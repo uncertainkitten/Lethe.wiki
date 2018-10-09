@@ -22,13 +22,13 @@ Components will be defined as follows
 
 
 The following routes will be defined in App - only the splash page and login pages have the navbar and footer
-- /
+- `/`
   - Splash
-- /login
+- `/login`
   - SessionForm
-- /signup
+- `/signup`
   - SessionForm
-- /channels/serverId/channelId
+- `/channels/serverId/channelId`
   - ChannelNavBar
   - ServerIndex
     - ServerIndexItem
@@ -39,14 +39,14 @@ The following routes will be defined in App - only the splash page and login pag
     - MessageForm
   - MemberIndex
     - MemberIndexItem
-- /channels/@me/userId
+- `/channels/@me/userId`
   - ChannelNavBar
   - ChannelIndex (list of users that you've messaged)
     - ChannelIndexItem
   - MessageIndex
     - MessageIndexItem
     - MessageForm
-- /servers/new
+- `/servers/new`
   - ServerForm
 
 
