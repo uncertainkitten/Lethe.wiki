@@ -1,6 +1,6 @@
 # Welcome to Lethe - what will (eventually) be a clone of Discord
 
-- [Live (not yet active)](dummy-link)
+- [Live)](https://lethe-project.herokuapp.com/#/)
 - [MVP List](MVP-List)
 - [Schema](schema)
 - [Sample State](Sample-State)
